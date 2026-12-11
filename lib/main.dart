@@ -10,7 +10,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Taxi Fare App',
+      title: 'Fairwise',
       debugShowCheckedModeBanner: false,
       theme: ThemeData.dark().copyWith(
         scaffoldBackgroundColor: const Color(0xFF111111),
@@ -144,7 +144,7 @@ class _HomePageState extends State<HomePage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('🚕 Taxi Fare App'),
+        title: const Text('🚕 FAIRWISE'),
         backgroundColor: const Color(0xFF111111),
         centerTitle: true,
       ),
